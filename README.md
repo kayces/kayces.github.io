@@ -1,10 +1,19 @@
 # kayces.github.io
 
-Open-source developer tools, Model Context Protocol (MCP) stdio servers, 13 zero-permission Mozilla Firefox Add-ons, and smart hardware engineering indexes maintained by [@kayces](https://github.com/kayces):
+Open-source developer tools, Model Context Protocol (MCP) stdio servers, 21 zero-permission Mozilla Firefox Add-ons, and 18 production compliance & hardware engineering engines (4,290+ pages) maintained by [@kayces](https://github.com/kayces):
 
-- **Live Portal**: [https://kayces.github.io/](https://kayces.github.io/)
+- **Live Engineering Index Portal**: [https://kayces.github.io/](https://kayces.github.io/)
+- **WebToolsBox Root Portal & 200+ Deep Tool Directory**: [https://web-tools-box.com/](https://web-tools-box.com/) · [https://web-tools-box.com/directory/](https://web-tools-box.com/directory/)
+- **CNvsGlobal Smart Hardware Hub (1,826+ Pages · 14 Hardware Categories)**: [https://cnvsglobal.com/](https://cnvsglobal.com/)
+  - **Desktop UV & UV-DTF Printer Standby Ink TCO & Rotary Skew Hub**: [https://cnvsglobal.com/uv-printers/](https://cnvsglobal.com/uv-printers/)
+  - **Prosumer 3D Scanner GPU VRAM, Mac M1–M4 & Spray Hub**: [https://cnvsglobal.com/3d-scanners/](https://cnvsglobal.com/3d-scanners/)
+  - **2026 Smart Hardware Region-Lock Index (Open CSV)**: [https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/](https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/)
+- **New Wave-9 & Wave-10 Flagship Engines**:
+  - **ESSPermitLab — US/CA Home Battery IRC R328, NFPA 855 & UL 9540 2D Setback Planner (61p)**: [https://ess-permit.web-tools-box.com/](https://ess-permit.web-tools-box.com/)
+  - **ReformerFit Lab — Pilates Reformer Carriage Travel, Ceiling & Spring Poundage Engine (59p)**: [https://pilates-fit.web-tools-box.com/](https://pilates-fit.web-tools-box.com/)
+  - **LoPanSolar — Local Floor-Plan Period 9 (2024–2044) Compass & Solar West-Glare Lab (64p)**: [https://fengshui-compass.web-tools-box.com/](https://fengshui-compass.web-tools-box.com/)
+  - **AttachLoop — Dual-Partner Conflict Loop & Secular De-Escalation Script Builder (74p)**: [https://attachment-repair.web-tools-box.com/](https://attachment-repair.web-tools-box.com/)
 - **Hardware & Electrical MCP Server (`npx -y github:kayces/smart-hardware-region-lock-mcp`)**: [https://github.com/kayces/smart-hardware-region-lock-mcp](https://github.com/kayces/smart-hardware-region-lock-mcp)
 - **App & Extension Compliance MCP Server (`npx -y github:kayces/app-compliance-mcp`)**: [https://github.com/kayces/app-compliance-mcp](https://github.com/kayces/app-compliance-mcp)
-- **13 Official Mozilla Firefox Add-ons (`addons.mozilla.org`)**: [https://addons.mozilla.org/en-US/firefox/user/20431600/](https://addons.mozilla.org/en-US/firefox/user/20431600/)
+- **21 Official Mozilla Firefox Add-ons (`addons.mozilla.org`)**: [https://addons.mozilla.org/en-US/firefox/user/20431600/](https://addons.mozilla.org/en-US/firefox/user/20431600/)
 - **Developer Store-Approval Privacy Policy Generator**: [https://privacy-policy-generator.web-tools-box.com/](https://privacy-policy-generator.web-tools-box.com/)
-- **2026 Smart Hardware Region-Lock Index (159-Model Audit & Open CSV)**: [https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/](https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/)
