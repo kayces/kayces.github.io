@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>WebToolsBox Labs &amp; CNvsGlobal — Open-Source Engineering Tools, MCP Servers &amp; Hardware Audits</title>
-  <meta name="description" content="Open-source engineering calculators, Model Context Protocol (MCP) compliance servers, and the 159-model China vs. Global Smart Hardware Region-Lock &amp; Voltage Index by @kayces.">
+  <title>WebToolsBox Labs &amp; CNvsGlobal — Open-Source Engineering Tools, MCP Servers, Firefox Add-ons &amp; Hardware Audits</title>
+  <meta name="description" content="Open-source engineering calculators, 2 zero-dependency Model Context Protocol (MCP) servers, 13 official Mozilla Firefox Add-ons, and the 159-model China vs. Global Smart Hardware Region-Lock Index by @kayces.">
   <link rel="canonical" href="https://kayces.github.io/">
   <style>
     :root {
@@ -55,7 +55,7 @@
       letter-spacing: -.03em;
       font-weight: 850;
     }
-    .lead { margin: 0; color: var(--ink2); max-width: 820px; font-size: 1.02rem; }
+    .lead { margin: 0; color: var(--ink2); max-width: 860px; font-size: 1.02rem; }
     .quick-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
     .btn {
       display: inline-flex;
@@ -131,6 +131,31 @@
       font: 12.5px/1.5 var(--mono);
       margin: 10px 0 0;
     }
+    .amo-table-wrap {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .88rem;
+    }
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    th {
+      background: #f8fafc;
+      font-family: var(--mono);
+      font-size: .75rem;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: var(--mut);
+    }
+    tr:last-child td { border-bottom: 0; }
     footer {
       margin-top: 44px;
       padding-top: 20px;
@@ -147,23 +172,38 @@
 <body>
   <div class="wrap">
     <header>
-      <span class="eyebrow">@kayces · Open Engineering Index · MIT Datasets &amp; MCP Tools</span>
+      <span class="eyebrow">@kayces · Open Engineering Index · 2 MCP Servers · 13 Firefox Add-ons · MIT Datasets</span>
       <h1>WebToolsBox Labs &amp; CNvsGlobal Engineering Index</h1>
       <p class="lead">
-        Deterministic developer compliance generators, zero-dependency Model Context Protocol (MCP) tools, and open CSV/JSON hardware compatibility matrices maintained by <a href="https://github.com/kayces">@kayces</a>.
+        Deterministic developer compliance generators, zero-dependency Model Context Protocol (MCP) stdio servers, 13 zero-permission Mozilla Firefox Add-ons, and open CSV/JSON hardware compatibility matrices maintained by <a href="https://github.com/kayces">@kayces</a>.
       </p>
       <div class="quick-links">
-        <a class="btn primary" href="https://github.com/kayces/app-compliance-mcp">app-compliance-mcp (npx MCP Server)</a>
-        <a class="btn teal" href="https://privacy-policy-generator.web-tools-box.com/">Developer Store Policy Generator</a>
+        <a class="btn primary" href="https://github.com/kayces/smart-hardware-region-lock-mcp">smart-hardware-region-lock-mcp (New MCP)</a>
+        <a class="btn primary" href="https://github.com/kayces/app-compliance-mcp">app-compliance-mcp (MCP Server)</a>
+        <a class="btn teal" href="https://addons.mozilla.org/en-US/firefox/user/20431600/">13 Official Mozilla Firefox Add-ons</a>
         <a class="btn" href="https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/">2026 Hardware Region-Lock Index (159 CSV)</a>
-        <a class="btn" href="https://web-tools-box.com/">WebToolsBox Portal</a>
+        <a class="btn" href="https://privacy-policy-generator.web-tools-box.com/">Developer Store Policy Generator</a>
       </div>
     </header>
 
     <main>
-      <h2>1. Flagship Research, MCP Server &amp; Developer Compliance</h2>
-      <p class="sec-sub">Open-source CLI/MCP tooling paired with stateless HTTP 200 SSR compliance generators and open hardware datasets.</p>
+      <h2>1. Flagship MCP Servers, Research &amp; Developer Compliance</h2>
+      <p class="sec-sub">Zero-dependency Node.js (&gt;= 18) offline MCP stdio servers paired with stateless HTTP 200 SSR compliance generators and open hardware datasets.</p>
       <div class="grid">
+        <article class="card blue">
+          <div>
+            <span class="tag">NEW MCP STDIO SERVER · 159 MODELS · 49 BOMS</span>
+            <h3><a href="https://github.com/kayces/smart-hardware-region-lock-mcp">smart-hardware-region-lock-mcp (Hardware &amp; Electrical MCP)</a></h3>
+            <p>Offline MCP server bundling <code>check_hardware_region_lock</code> (159 CN vs. Global SKUs), <code>find_compatible_parts_bom</code> (49 cross-gen spare-part packs), and <code>check_appliance_electrical_sizing</code> (NEC 625.42 EV, HVAC LRA, 220V step-up, 12V E-01, ASCE 7 &amp; AS/NZS 5139).</p>
+            <pre>npx -y github:kayces/smart-hardware-region-lock-mcp</pre>
+          </div>
+          <div class="links">
+            <a href="https://github.com/kayces/smart-hardware-region-lock-mcp">GitHub Repo</a>
+            <a href="https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/">159-Model Report</a>
+            <a href="https://cnvsglobal.com/parts-compatibility/">Parts Checker</a>
+          </div>
+        </article>
+
         <article class="card featured">
           <div>
             <span class="tag">MCP STDIO SERVER · NODE &gt;= 18 · 0 DEPS</span>
@@ -185,8 +225,7 @@
           </div>
           <div class="links">
             <a href="https://privacy-policy-generator.web-tools-box.com/">Live Generator</a>
-            <a href="https://privacy-policy-generator.web-tools-box.com/chrome-extension-privacy-policy-generator/">Chrome MV3</a>
-            <a href="https://privacy-policy-generator.web-tools-box.com/disclaimer-generator/">Disclaimer</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/mv3-privacy-permission-auditor/">Firefox Add-on</a>
             <a href="https://github.com/kayces/developer-store-privacy-policy-templates">MIT Templates</a>
           </div>
         </article>
@@ -199,8 +238,8 @@
           </div>
           <div class="links">
             <a href="https://cnvsglobal.com/">CNvsGlobal Hub</a>
-            <a href="https://cnvsglobal.com/report/china-vs-global-hardware-region-lock-index/">2026 Report &amp; CSV</a>
-            <a href="https://cnvsglobal.com/3d-scanners/">3D Scanners GPU Matrix</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/cnvsglobal-region-lock-checker/">Firefox Add-on</a>
+            <a href="https://github.com/kayces/cn-vs-global-smart-hardware-db">Open Dataset</a>
             <a href="https://cnvsglobal.com/parts-compatibility/">Cross-Gen Parts</a>
           </div>
         </article>
@@ -217,6 +256,7 @@
           </div>
           <div class="links">
             <a href="https://ev-bypass.web-tools-box.com/">Open Calculator</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/ev-panel-bypass-gfci-checker/">Firefox Add-on</a>
             <a href="https://github.com/kayces/us-ev-charger-gfci-nec-625-42-bypass-matrix">Open Dataset</a>
           </div>
         </article>
@@ -229,6 +269,7 @@
           </div>
           <div class="links">
             <a href="https://ac-backup.web-tools-box.com/">Open Calculator</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/ac-soft-start-generator-sizer/">Firefox Add-on</a>
             <a href="https://github.com/kayces/central-ac-lra-soft-start-generator-matrix">Open Dataset</a>
           </div>
         </article>
@@ -241,6 +282,7 @@
           </div>
           <div class="links">
             <a href="https://water-shutoff.web-tools-box.com/">Open Calculator</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/water-shutoff-pipe-checker/">Firefox Add-on</a>
             <a href="https://github.com/kayces/us-home-insurance-water-shutoff-pipe-matrix">Open Dataset</a>
           </div>
         </article>
@@ -253,6 +295,7 @@
           </div>
           <div class="links">
             <a href="https://pergola-load.web-tools-box.com/">Open Calculator</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/pergola-wind-slab-permit-calc/">Firefox Add-on</a>
             <a href="https://github.com/kayces/pergola-wind-uplift-slab-permit-matrix">Open Dataset</a>
           </div>
         </article>
@@ -265,7 +308,8 @@
           </div>
           <div class="links">
             <a href="https://diesel-heater.web-tools-box.com/">Open Calculator</a>
-            <a href="https://diesel-heater.web-tools-box.com/de/">Deutsch</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/diesel-heater-e01-30a-matcher/">Firefox Add-on</a>
+            <a href="https://github.com/kayces/12v-diesel-heater-e01-30a-power-station-matrix">Open Dataset</a>
           </div>
         </article>
 
@@ -301,7 +345,8 @@
           </div>
           <div class="links">
             <a href="https://ebike-legal.web-tools-box.com/">E-Bike Checker</a>
-            <a href="https://ebike-legal.web-tools-box.com/escooters/">EU E-Scooters</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/ebike-ul2849-street-legal/">E-Bike Add-on</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/eu-escooter-abe-dgt-checker/">EU Scooter Add-on</a>
             <a href="https://github.com/kayces/ebike-ul2849-street-legal-matrix">Open Dataset</a>
           </div>
         </article>
@@ -314,6 +359,7 @@
           </div>
           <div class="links">
             <a href="https://mac-ssd.web-tools-box.com/">Open Matcher</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/mac-usb4-tb5-ssd-matcher/">Firefox Add-on</a>
             <a href="https://github.com/kayces/apple-silicon-usb4-tb5-external-ssd-matrix">Open Dataset</a>
           </div>
         </article>
@@ -326,6 +372,7 @@
           </div>
           <div class="links">
             <a href="https://switch2-compat.web-tools-box.com/">Open Checker</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/switch-2-dock-microsd-checker/">Firefox Add-on</a>
             <a href="https://github.com/kayces/nintendo-switch-2-dock-microsd-express-db">Open Dataset</a>
           </div>
         </article>
@@ -338,6 +385,7 @@
           </div>
           <div class="links">
             <a href="https://steam-frame-calc.web-tools-box.com/">Open Planner</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/steam-frame-45w-pd-6ghz-calc/">Firefox Add-on</a>
             <a href="https://github.com/kayces/valve-steam-frame-45w-pd-6ghz-matrix">Open Dataset</a>
           </div>
         </article>
@@ -350,6 +398,7 @@
           </div>
           <div class="links">
             <a href="https://kids-ai-blocker.web-tools-box.com/">DNS Generator</a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/kids-ai-dns-blocklist-helper/">Firefox Add-on</a>
             <a href="https://github.com/kayces/ai-companion-parental-blocklist">Raw Blocklists</a>
           </div>
         </article>
@@ -358,7 +407,7 @@
           <div>
             <span class="tag">FAST ZERO-LOGIN WEB UTILITIES</span>
             <h3><a href="https://web-tools-box.com/">WebToolsBox Everyday Calculators &amp; Utilities</a></h3>
-            <p>Zero-account browser tools for daily workflows: <a href="https://playback-speed-calculator.web-tools-box.com/">Playback Speed Calculator</a>, <a href="https://gold-calc.web-tools-box.com/">Troy Ounce &amp; Karat Gold Calculator</a>, <a href="https://morse-translator.web-tools-box.com/">Morse Code Audio Translator</a>, <a href="https://random-group-generator.web-tools-box.com/">Random Team Generator</a>, <a href="https://maze-generator.web-tools-box.com/"> Printable Maze Generator</a>, and <a href="https://neuralese.web-tools-box.com/">Neuralese AI Concept Hub</a>.</p>
+            <p>Zero-account browser tools for daily workflows: <a href="https://playback-speed-calculator.web-tools-box.com/">Playback Speed Calculator</a>, <a href="https://gold-calc.web-tools-box.com/">Troy Ounce &amp; Karat Gold Calculator</a>, <a href="https://morse-translator.web-tools-box.com/">Morse Code Audio Translator</a>, <a href="https://random-group-generator.web-tools-box.com/">Random Team Generator</a>, <a href="https://maze-generator.web-tools-box.com/">Printable Maze Generator</a>, and <a href="https://neuralese.web-tools-box.com/">Neuralese AI Concept Hub</a>.</p>
           </div>
           <div class="links">
             <a href="https://web-tools-box.com/">All WebToolsBox Apps</a>
@@ -367,11 +416,92 @@
           </div>
         </article>
       </div>
+
+      <h2>3. Official Mozilla Firefox Add-ons (13 Zero-Permission Offline Extensions)</h2>
+      <p class="sec-sub">Published under <a href="https://addons.mozilla.org/en-US/firefox/user/20431600/">WebToolsBox Labs on addons.mozilla.org</a> — 100% offline popup execution, <code>"permissions": []</code>, and zero user telemetry.</p>
+      <div class="amo-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Mozilla Firefox Add-on</th>
+              <th>Offline Engineering Scope</th>
+              <th>Companion Web Tool</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/mv3-privacy-permission-auditor/"><strong>MV3 Privacy &amp; Permission Review Checker</strong></a></td>
+              <td>Manifest V3 permission risk scan, Single Purpose &amp; Limited Use justifications</td>
+              <td><a href="https://privacy-policy-generator.web-tools-box.com/chrome-extension-privacy-policy-generator/">MV3 Policy Generator</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/cnvsglobal-region-lock-checker/"><strong>CNvsGlobal Region-Lock &amp; Voltage Checker</strong></a></td>
+              <td>China vs. Global smart hardware <code>+86</code>/IP region locks &amp; 220V dock checks</td>
+              <td><a href="https://cnvsglobal.com/">CNvsGlobal.com</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/ebike-ul2849-street-legal/"><strong>StreetLegalEBike UL 2849 &amp; Rollerbank Checker</strong></a></td>
+              <td>41 e-bikes across 12 US/UK/EU/AU laws, NYC Local Law 39 &amp; Dutch Rollerbank</td>
+              <td><a href="https://ebike-legal.web-tools-box.com/">StreetLegalEBike</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/steam-frame-45w-pd-6ghz-calc/"><strong>Steam Frame 45W PD, microSD &amp; 6GHz Checker</strong></a></td>
+              <td>Valve Steam Frame 15V/3A USB-PD VR runtime, FAA 100Wh &amp; 6GHz PCVR routers</td>
+              <td><a href="https://steam-frame-calc.web-tools-box.com/">SteamFrameCalc</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/kids-ai-dns-blocklist-helper/"><strong>KidsAIBlocker Parental DNS Blocklist</strong></a></td>
+              <td>35 AI chat platforms &amp; 63 Classroom-safe domains for NextDNS, AdGuard &amp; FRITZ!Box</td>
+              <td><a href="https://kids-ai-blocker.web-tools-box.com/">KidsAIBlocker</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/switch-2-dock-microsd-checker/"><strong>Switch 2 Dock &amp; microSD Express Checker</strong></a></td>
+              <td>Firmware 21.0+/22.x TV dock HDMI status, microSD Express vs. UHS-I &amp; 60W PD</td>
+              <td><a href="https://switch2-compat.web-tools-box.com/">Switch2Compat</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/water-shutoff-pipe-checker/"><strong>US Insurance Water Shutoff &amp; Pipe Sizer</strong></a></td>
+              <td>8 US insurer shutoff mandates &amp; ASTM CTS vs. IPS pipe circumference SKU matcher</td>
+              <td><a href="https://water-shutoff.web-tools-box.com/">WaterShutoffCalc</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/ac-soft-start-generator-sizer/"><strong>Central AC Soft-Start &amp; Generator Sizer</strong></a></td>
+              <td>2–5 Ton LRA soft starters, NG/Propane generator derating &amp; NEC 702 neutral check</td>
+              <td><a href="https://ac-backup.web-tools-box.com/">ACBackupCalc</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/ev-panel-bypass-gfci-checker/"><strong>EV Panel Bypass, GFCI &amp; 14-50 Checker</strong></a></td>
+              <td>NEC 625.42 / CEC 8-106 100A/125A EVEMS bypass, 50A GFCI &amp; 75 in-lb 14-50 BOM</td>
+              <td><a href="https://ev-bypass.web-tools-box.com/">EVBypassCalc</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/mac-usb4-tb5-ssd-matcher/"><strong>Mac USB4 &amp; TB5 External SSD Matcher</strong></a></td>
+              <td>Apple Silicon M1–M4 ASM2464PD USB4 / JHL9480 TB5 enclosures &amp; M.2 PCB fit</td>
+              <td><a href="https://mac-ssd.web-tools-box.com/">MacSSDCalc</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/eu-escooter-abe-dgt-checker/"><strong>EU E-Scooter ABE, DGT VMP &amp; RDW Checker</strong></a></td>
+              <td>German KBA ABE P-numbers, Spain 22 Jan 2027 DGT VMP ban &amp; Dutch RDW rules</td>
+              <td><a href="https://ebike-legal.web-tools-box.com/escooters/">EU E-Scooter Hub</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/pergola-wind-slab-permit-calc/"><strong>Pergola Wind, 4-In Slab &amp; Permit Sizer</strong></a></td>
+              <td>ASCE 7 post wind uplift, 4-in patio slab vs. Sonotube piers &amp; IRC R105.2 permits</td>
+              <td><a href="https://pergola-load.web-tools-box.com/">PergolaLoadCalc</a></td>
+            </tr>
+            <tr>
+              <td><a href="https://addons.mozilla.org/en-US/firefox/addon/diesel-heater-e01-30a-matcher/"><strong>Diesel Heater E-01 &amp; 30A Power Matcher</strong></a></td>
+              <td>18 power stations (12V/30A vs. 10A E-01 trips), 0°C LiFePO4 &amp; 10–16 AWG drop</td>
+              <td><a href="https://diesel-heater.web-tools-box.com/">DieselHeaterCalc</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </main>
 
     <footer>
       <span>Maintained by <a href="https://github.com/kayces">@kayces</a> (WebToolsBox Labs &amp; CNvsGlobal). All open datasets and MCP servers released under the MIT License.</span>
-      <span><a href="https://kayces.github.io/sitemap.xml">Sitemap</a> · <a href="https://github.com/kayces">GitHub Profile</a></span>
+      <span><a href="https://addons.mozilla.org/en-US/firefox/user/20431600/">Mozilla Add-ons Profile</a> · <a href="https://kayces.github.io/sitemap.xml">Sitemap</a> · <a href="https://github.com/kayces">GitHub Profile</a></span>
     </footer>
   </div>
 </body>
