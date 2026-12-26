@@ -1,10 +1,15 @@
 # kayces.github.io
 
-Open-source developer tools, Model Context Protocol (MCP) stdio servers, 23 zero-permission Mozilla Firefox Add-ons, and 19 production compliance & hardware engineering engines (4,350+ pages) maintained by [@kayces](https://github.com/kayces):
+Open-source developer tools, 3 Model Context Protocol (MCP) servers, 23 zero-permission Mozilla Firefox Add-ons, and 23 production compliance, developer & hardware engineering engines (4,700+ pages) maintained by [@kayces](https://github.com/kayces):
 
 - **Live Engineering Index Portal**: [https://kayces.github.io/](https://kayces.github.io/)
-- **WebToolsBox Root Portal & 200+ Deep Tool Directory**: [https://web-tools-box.com/](https://web-tools-box.com/) · [https://web-tools-box.com/directory/](https://web-tools-box.com/directory/)
-- **CNvsGlobal Smart Hardware Hub (1,826+ Pages · 15 Hardware Categories)**: [https://cnvsglobal.com/](https://cnvsglobal.com/)
+- **WebToolsBox Root Portal & 240+ Deep Tool Directory**: [https://web-tools-box.com/](https://web-tools-box.com/) · [https://web-tools-box.com/directory/](https://web-tools-box.com/directory/)
+- **New Self-Serve Developer, Quant, B2B & Learning Engines**:
+  - **PeelDesign — Live Any-URL DESIGN.md Compiler & 77-System Token Library (85p)**: [https://design-md.web-tools-box.com/](https://design-md.web-tools-box.com/)
+  - **AlphaRadar — SEC Form 4 Code P Cluster-Buy Radar & Streamable HTTP Remote MCP (82p)**: [https://alpha-radar.web-tools-box.com/](https://alpha-radar.web-tools-box.com/)
+  - **SignalLeads — 1,313 HTTP-200 & DNS MX-Verified B2B Tech-Stack CSV Datasets (33p)**: [https://signal-leads.web-tools-box.com/](https://signal-leads.web-tools-box.com/)
+  - **LittleStar & Hikari Readers — Heritage Mandarin & Japanese Tadoku Audio PWA (64p)**: [https://story-readers.web-tools-box.com/](https://story-readers.web-tools-box.com/)
+- **CNvsGlobal Smart Hardware Hub (1,910 Pages · 15 Hardware Categories)**: [https://cnvsglobal.com/](https://cnvsglobal.com/)
   - **Smart Bidet Toilet Rough-In, Dynamic GPM & GFCI Hub**: [https://cnvsglobal.com/smart-toilets/](https://cnvsglobal.com/smart-toilets/)
   - **Desktop UV & UV-DTF Printer Standby Ink TCO & Rotary Skew Hub**: [https://cnvsglobal.com/uv-printers/](https://cnvsglobal.com/uv-printers/)
   - **Prosumer 3D Scanner GPU VRAM, Mac M1–M4 & Spray Hub**: [https://cnvsglobal.com/3d-scanners/](https://cnvsglobal.com/3d-scanners/)
